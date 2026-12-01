@@ -1,0 +1,10 @@
+# Trained/tested with: numpy 2.4, pandas 3.0, scikit-learn 1.8, xgboost 3.4, scapy 2.7 (Python 3.12)
+# Older versions usually work; if models/hybrid_ids.pkl will not load, rebuild it (see README step 5).
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+scapy
+matplotlib
+plyer        # optional: Windows desktop notifications
